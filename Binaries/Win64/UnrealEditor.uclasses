@@ -1,0 +1,16 @@
+{
+  "BuildId": "61469031",
+  "Modules": {
+    "RushHour": {
+      "Classes": [
+        "RushHUD",
+        "RushMode",
+        "RushPawn"
+      ],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}
